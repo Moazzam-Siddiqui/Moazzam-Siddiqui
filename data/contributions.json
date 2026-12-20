@@ -2,41 +2,6 @@
   "username": "Moazzam-Siddiqui",
   "days": [
     {
-      "date": "2025-12-14",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "level": 0,
-      "count": 0
-    },
-    {
       "date": "2025-12-21",
       "level": 0,
       "count": 0
@@ -1853,20 +1818,25 @@
     },
     {
       "date": "2026-12-19",
-      "level": 0,
-      "count": 0
+      "level": 2,
+      "count": 11
+    },
+    {
+      "date": "2026-12-20",
+      "level": 1,
+      "count": 4
     }
   ],
   "stats": {
-    "total": 564,
-    "current_streak": 4,
+    "total": 579,
+    "current_streak": 6,
     "longest_streak": 65,
     "best_day": {
       "date": "2026-11-07",
       "count": 85
     },
-    "active_days": 116,
-    "busiest_weekday": "Wednesday",
+    "active_days": 118,
+    "busiest_weekday": "Saturday",
     "monthly": {
       "2025-12": 0,
       "2026-01": 8,
@@ -1880,11 +1850,11 @@
       "2026-09": 30,
       "2026-10": 30,
       "2026-11": 274,
-      "2026-12": 49
+      "2026-12": 64
     },
     "range": [
-      "2025-12-14",
-      "2026-12-19"
+      "2025-12-21",
+      "2026-12-20"
     ]
   }
 }
