@@ -5,7 +5,7 @@
   "followers": 8,
   "stars": 38,
   "languages": {
-    "JavaScript": 65247572,
+    "JavaScript": 65247558,
     "Jupyter Notebook": 1587666,
     "Python": 928358,
     "Java": 456447,
@@ -15,8 +15,8 @@
     "CSS": 16607,
     "PLpgSQL": 15834,
     "C": 14630,
+    "Astro": 12971,
     "Dockerfile": 10706,
-    "Astro": 1737,
     "PowerShell": 887,
     "Batchfile": 751,
     "Shell": 283
